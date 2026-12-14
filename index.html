@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bruno Matheus · Fodaxman 2026 — Sala de entrega 41Filmes</title>
+<meta name="description" content="Bruno Matheus, vice-campeão do Fodaxman 2026, com vaga para o Norseman 2027. Filme, report e fotos por 41Filmes.">
+<meta property="og:title" content="Bruno Matheus · Fodaxman 2026 → Norseman 2027">
+<meta property="og:description" content="Vice-campeão do Fodaxman 2026. Próxima parada: Noruega. Filme, report e fotos por 41Filmes.">
+<meta property="og:image" content="img/poster/filme.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c0d0c; --bg2:#121412; --ink:#efe7d8; --mute:#a39c8f; --line:rgba(239,231,216,.12);
+  --acc:#d9b98a; --teal:#5f8f8b;
+  --serif:'Instrument Serif', Georgia, serif; --sans:'DM Sans', system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{width:min(1180px,90vw);margin:0 auto}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--mute);font-weight:400}
+.eyebrow b{color:var(--acc);font-weight:400}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(40px,6vw,76px)}
+h2 i,h1 i{color:var(--acc)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:#d8d0c1;max-width:640px}
+
+/* topo */
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 4vw;transition:background .3s;background:linear-gradient(180deg,rgba(12,13,12,.55),rgba(12,13,12,0))}
+header.solid{background:rgba(12,13,12,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font-size:12px;letter-spacing:.24em;text-transform:uppercase;text-decoration:none}
+.brand span{color:var(--mute);margin-left:10px}
+nav{display:flex;gap:26px;font-size:13px}
+nav a{text-decoration:none;color:#cfc7b8}
+nav a:hover{color:var(--acc)}
+nav .nor{color:var(--acc)}
+@media (max-width:820px){nav a:not(.nor){display:none}.brand span{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:0 0 9vh;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(img/poster/filme.jpg) center/cover no-repeat;transform:scale(1.06);animation:drift 24s ease-out forwards}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,13,12,.35) 0%,rgba(12,13,12,.05) 35%,rgba(12,13,12,.75) 78%,var(--bg) 100%)}
+@keyframes drift{to{transform:scale(1)}}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(64px,11vw,168px);margin:18px 0 10px}
+.hero .sub{font-size:clamp(18px,2vw,24px);color:#e6dccb;max-width:620px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-size:14px;letter-spacing:.04em;text-decoration:none;border:1px solid var(--line);transition:.25s}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:500}
+.btn.solid:hover{background:var(--acc);border-color:var(--acc)}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+
+/* faixa de números */
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:28px 0 26px}
+.facts div+div{border-left:1px solid var(--line);padding-left:28px}
+.facts strong{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,46px);line-height:1}
+.facts span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+@media (max-width:820px){.facts .wrap{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0;padding-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+section{padding:120px 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}
+.head .eyebrow{margin-bottom:18px}
+@media (max-width:820px){.head{grid-template-columns:1fr;gap:18px}section{padding:84px 0}}
+
+.player{position:relative;background:#000;border-radius:6px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.player video{width:100%;height:auto;background:#000}
+.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px;font-size:13px;color:var(--mute)}
+.meta a{color:var(--acc);text-decoration:none}
+
+.split{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:70px;align-items:center}
+.split .player{max-width:420px}
+@media (max-width:820px){.split{grid-template-columns:1fr;gap:34px}}
+
+/* fotos */
+.gal-title{display:flex;justify-content:space-between;align-items:baseline;margin:56px 0 18px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.gal-title h3{font-size:30px}
+.gal-title span{font-size:12px;letter-spacing:.18em;color:var(--mute);text-transform:uppercase}
+.grid{columns:3 300px;column-gap:12px}
+.grid button{all:unset;cursor:zoom-in;display:block;margin:0 0 12px;break-inside:avoid;overflow:hidden;border-radius:4px}
+.grid img{width:100%;transition:transform .6s ease,filter .4s;filter:saturate(.96)}
+.grid button:hover img{transform:scale(1.035);filter:saturate(1.08)}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,9,8,.96);display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:92vw;max-height:88vh;border-radius:3px}
+.lb button{position:absolute;background:none;border:0;color:var(--ink);font-size:30px;cursor:pointer;padding:18px;font-family:var(--sans);font-weight:300}
+.lb .x{top:10px;right:16px}.lb .p{left:10px}.lb .n{right:10px}
+.lb .c{position:absolute;bottom:18px;font-size:12px;letter-spacing:.2em;color:var(--mute)}
+
+/* arquivos */
+.files{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.file{border:1px solid var(--line);border-radius:6px;padding:24px;text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:180px;transition:.25s}
+.file:hover{border-color:var(--acc);background:var(--bg2)}
+.file small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.file strong{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.05}
+.file em{margin-top:auto;font-style:normal;font-size:13px;color:var(--acc)}
+@media (max-width:980px){.files{grid-template-columns:1fr 1fr}}
+
+/* norseman */
+#norseman{position:relative;padding:0;background:#090a0a}
+.nor-hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;padding-bottom:10vh;overflow:hidden}
+.nor-hero .bg{position:absolute;inset:0;background:url(img/fotos/23.jpg) 62% center/cover;filter:grayscale(.35) brightness(.8)}
+.nor-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,10,10,.2),rgba(9,10,10,.55) 55%,#090a0a)}
+.nor-hero .wrap{position:relative;z-index:2}
+.nor-hero h2{font-size:clamp(58px,10vw,150px);margin:16px 0 22px}
+.legs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.legs div{padding:40px 34px 44px 0}
+.legs div+div{padding-left:34px;border-left:1px solid var(--line)}
+.legs strong{font-family:var(--serif);font-weight:400;font-size:clamp(46px,5vw,72px);line-height:1;display:block}
+.legs span{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);margin:10px 0 14px}
+.legs p{color:#cfc7b8;font-size:16px}
+@media (max-width:820px){.legs{grid-template-columns:1fr}.legs div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+.block{padding:110px 0 0}
+.produz{display:grid;grid-template-columns:1fr 1.1fr;gap:70px}
+.produz ol{list-style:none;counter-reset:i}
+.produz li{counter-increment:i;padding:20px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:52px 1fr;font-size:18px}
+.produz li::before{content:"0" counter(i);font-family:var(--serif);color:var(--acc);font-size:22px}
+.produz li small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+@media (max-width:820px){.produz{grid-template-columns:1fr;gap:30px}}
+.cotas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px}
+.cota{border:1px solid var(--line);border-radius:8px;padding:34px 30px 30px;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(239,231,216,.025),transparent)}
+.cota.top{border-color:rgba(217,185,138,.55);background:linear-gradient(180deg,rgba(217,185,138,.09),transparent 70%)}
+.cota small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.cota h3{font-size:44px;margin:12px 0 6px}
+.cota .alt{font-size:14px;color:var(--acc);margin-bottom:22px}
+.cota ul{list-style:none;font-size:15px;color:#d8d0c1}
+.cota li{padding:10px 0;border-top:1px solid var(--line)}
+.cota .preco{margin-top:auto;padding-top:24px;font-size:13px;color:var(--mute)}
+@media (max-width:980px){.cotas{grid-template-columns:1fr}}
+.fecha{text-align:center;padding:120px 0 130px}
+.fecha h2{max-width:900px;margin:0 auto 26px}
+.fecha .cta{justify-content:center}
+
+footer{border-top:1px solid var(--line);padding:40px 0 50px;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none;color:#cfc7b8}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero .bg{animation:none}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <a class="brand" href="#inicio">41Filmes <span>Sala de entrega · Bruno Matheus</span></a>
+  <nav>
+    <a href="#filme">O filme</a>
+    <a href="#report">Report</a>
+    <a href="#fotos">Fotos</a>
+    <a href="#arquivos">Arquivos</a>
+    <a class="nor" href="#norseman">Rumo ao Norseman →</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio" style="padding-top:0">
+  <div class="bg"></div>
+  <div class="wrap">
+    <p class="eyebrow"><b>Fodaxman 2026</b> &nbsp;·&nbsp; Nova Veneza → Urubici &nbsp;·&nbsp; 12.12.2026</p>
+    <h1>Bruno <i>Matheus</i></h1>
+    <p class="sub">Vice-campeão do Fodaxman 2026. Próxima parada: Noruega.</p>
+    <div class="cta">
+      <a class="btn solid" href="#filme">▶ Assistir ao filme</a>
+      <a class="btn ghost" href="#norseman">Rumo ao Norseman ↓</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div><strong>10ª</strong><span>edição do Fodaxman</span></div>
+    <div><strong>2º</strong><span>lugar · vice-campeão</span></div>
+    <div><strong>2 km</strong><span>do fim, a virada</span></div>
+    <div><strong>2027</strong><span>vaga para o Norseman</span></div>
+  </div>
+</div>
+
+<section id="filme">
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="eyebrow">01 &nbsp;—&nbsp; O filme</p><h2>A volta ao <i>Fodaxman</i></h2></div>
+      <p class="lead">Anos atrás, o Bruno desdenhou essa prova e não terminou. Voltou no décimo ano do Fodaxman pra fazer uma prova bem feita: nadou no escuro, subiu a Serra do Rio do Rastro dentro da neblina e alcançou o argentino a dois quilômetros da chegada.</p>
+    </div>
+    <div class="player rv"><video controls preload="none" playsinline poster="img/poster/filme.jpg" src="video/filme.mp4"></video></div>
+    <div class="meta"><span>Documentário · 4min19 · 16:9</span><a href="video/filme.mp4" download>Baixar em 1080p ↓</a></div>
+  </div>
+</section>
+
+<section id="report" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="eyebrow">02 &nbsp;—&nbsp; Report · PT / EN</p><h2>No dia seguinte, <i>sentado no cooler</i></h2></div>
+      <p class="lead">Com a medalha na mão e o certificado da vaga do lado, ele conta a prova em menos de dois minutos: a natação, a bike conservadora, a corrida em que tirou a diferença. Legendado em português e inglês, pra rodar aqui e lá fora.</p>
+    </div>
+    <div class="player rv"><video controls preload="none" playsinline poster="img/poster/report.jpg" src="video/report.mp4"></video></div>
+    <div class="meta"><span>Report pós-prova · 1min50 · legendas PT + EN</span><a href="video/report.mp4" download>Baixar em 1080p ↓</a></div>
+  </div>
+</section>
+
+<section id="reels" style="padding-top:20px">
+  <div class="wrap split">
+    <div class="player rv"><video controls preload="none" playsinline poster="img/poster/preparacao.jpg" src="video/preparacao.mp4"></video></div>
+    <div class="rv">
+      <p class="eyebrow" style="margin-bottom:18px">03 &nbsp;—&nbsp; Reels</p>
+      <h2>A <i>preparação</i></h2>
+      <p class="lead" style="margin-top:24px">O último treino antes da largada, na represa, com o Bruno contando o que veio fazer ali. Foi o primeiro vídeo da cobertura a ir pro ar.</p>
+      <div class="meta"><span>Reels · 9:16</span><a href="video/preparacao.mp4" download>Baixar ↓</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="fotos" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head rv" style="margin-bottom:0">
+      <div><p class="eyebrow">04 &nbsp;—&nbsp; Fotos</p><h2>Dois dias, <i>em quadros</i></h2></div>
+      <p class="lead">Da represa na véspera até o cume com a equipe. Clique pra ver em tela cheia; as fotos em alta estão na pasta do projeto.</p>
+    </div>
+    <div class="gal-title"><h3>Véspera</h3><span>11.12 · Nova Veneza</span></div>
+    <div class="grid" data-from="1" data-to="11"></div>
+    <div class="gal-title"><h3>Dia de prova</h3><span>12.12 · da represa ao cume</span></div>
+    <div class="grid" data-from="12" data-to="24"></div>
+  </div>
+</section>
+
+<section id="arquivos" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head rv">
+      <div><p class="eyebrow">05 &nbsp;—&nbsp; Arquivos</p><h2>Tudo pra <i>baixar</i></h2></div>
+      <p class="lead">Versões leves pra mandar no WhatsApp e postar. Os masters em 4K, as fotos em alta e os frames da prova ficam na pasta do projeto.</p>
+    </div>
+    <div class="files rv">
+      <a class="file" href="video/filme.mp4" download><small>Filme · 1080p</small><strong>A volta ao Fodaxman</strong><em>Baixar mp4 ↓</em></a>
+      <a class="file" href="video/report.mp4" download><small>Report · 1080p</small><strong>Report PT / EN</strong><em>Baixar mp4 ↓</em></a>
+      <a class="file" href="video/preparacao.mp4" download><small>Reels · 9:16</small><strong>A preparação</strong><em>Baixar mp4 ↓</em></a>
+      <a class="file" href="https://drive.google.com/drive/folders/1_mysrgczpyPJFZBhNbDtxbra-2AbnVJV" target="_blank" rel="noopener"><small>4K · fotos em alta</small><strong>Pasta do projeto</strong><em>Abrir no Drive ↗</em></a>
+    </div>
+  </div>
+</section>
+
+<section id="norseman">
+  <div class="nor-hero">
+    <div class="bg"></div>
+    <div class="wrap">
+      <p class="eyebrow"><b>Próximo capítulo</b> &nbsp;·&nbsp; Noruega · agosto de 2027</p>
+      <h2>Rumo ao <i>Norseman</i></h2>
+      <p class="lead">Com o segundo lugar no Fodaxman, o Bruno ficou com uma das duas vagas da prova para o Norseman, a grande final do circuito Xtreme e um dos triatlos mais duros do mundo. Agora ele busca marcas que queiram fazer essa viagem com ele.</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="legs rv">
+      <div><strong>3,8 km</strong><span>Natação</span><p>A largada é um salto de uma balsa, de madrugada, na água gelada do fiorde de Hardanger.</p></div>
+      <div><strong>180 km</strong><span>Bike</span><p>Do nível do mar até o planalto de Hardangervidda, contra o vento e o frio da montanha.</p></div>
+      <div><strong>42,2 km</strong><span>Corrida</span><p>Uma maratona que termina no topo do Gaustatoppen, a 1.850 metros. Só os primeiros 160 chegam ao cume.</p></div>
+    </div>
+
+    <div class="block produz">
+      <div class="rv">
+        <p class="eyebrow" style="margin-bottom:18px">O que a 41Filmes vai produzir</p>
+        <h2 style="font-size:clamp(38px,5vw,62px)">A mesma equipe deste filme, <i>na Noruega</i></h2>
+        <p class="lead" style="margin-top:22px">Tudo o que você viu nesta página foi feito em dois dias de Fodaxman. No Norseman a marca entra na história desde a preparação.</p>
+      </div>
+      <ol class="rv">
+        <li><span>Documentário da jornada<small>Da preparação no Brasil até o cume do Gaustatoppen.</small></span></li>
+        <li><span>Série de Reels<small>Antes, durante e depois da prova, no ritmo das redes.</small></span></li>
+        <li><span>Report bilíngue<small>Em português e inglês, pra marca usar aqui e lá fora.</small></span></li>
+        <li><span>Fotos e frames tratados<small>Pra campanha, imprensa e redes da marca.</small></span></li>
+        <li><span>Conteúdo dedicado à marca<small>O produto no treino, na viagem e no dia da prova.</small></span></li>
+      </ol>
+    </div>
+
+    <div class="block">
+      <div class="head rv" style="margin-bottom:0">
+        <div><p class="eyebrow" style="margin-bottom:18px">Cotas de patrocínio</p><h2 style="font-size:clamp(38px,5vw,62px)">Três jeitos de <i>ir junto</i></h2></div>
+        <p class="lead">Cada cota leva a marca pra dentro do conteúdo, não só pro uniforme. Os valores a gente conversa direto.</p>
+      </div>
+      <div class="cotas rv">
+        <div class="cota top">
+          <small>Cota master · 1 marca</small>
+          <h3>Cume</h3>
+          <p class="alt">A marca que leva o Bruno até o topo</p>
+          <ul>
+            <li>Marca principal no uniforme e no carro de apoio</li>
+            <li>Documentário “apresentado por” a marca</li>
+            <li>Um filme curto exclusivo da marca</li>
+            <li>Presença em todos os Reels e no report</li>
+            <li>Fotos liberadas pra campanha</li>
+          </ul>
+          <p class="preco">Valor sob consulta</p>
+        </div>
+        <div class="cota">
+          <small>Cota ouro</small>
+          <h3>Planalto</h3>
+          <p class="alt">Na estrada, do início ao fim</p>
+          <ul>
+            <li>Logo no uniforme</li>
+            <li>Marca no documentário e nos Reels da prova</li>
+            <li>Dois Reels com a marca em destaque</li>
+            <li>Fotos liberadas pras redes</li>
+          </ul>
+          <p class="preco">Valor sob consulta</p>
+        </div>
+        <div class="cota">
+          <small>Cota apoio</small>
+          <h3>Fiorde</h3>
+          <p class="alt">Quem acredita desde a largada</p>
+          <ul>
+            <li>Logo nos créditos do documentário</li>
+            <li>Marca nesta página</li>
+            <li>Menção nos Reels da viagem</li>
+            <li>Fotos liberadas pras redes</li>
+          </ul>
+          <p class="preco">Valor sob consulta</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="fecha rv">
+      <p class="eyebrow" style="margin-bottom:22px">E aí… será que a gente vai?</p>
+      <h2>Vamos levar a sua marca até o <i>Gaustatoppen</i>.</h2>
+      <div class="cta">
+        <a class="btn solid" id="zap" href="#" target="_blank" rel="noopener">Falar com o Bruno no WhatsApp</a>
+        <a class="btn ghost" href="#filme">Rever o filme</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Filme, report e fotos por <a href="https://41filmes.com" target="_blank" rel="noopener">41Filmes</a> · Curitiba</span>
+    <span><a href="mailto:contato@41filmes.com">contato@41filmes.com</a> &nbsp;·&nbsp; <a href="https://instagram.com/41filmes" target="_blank" rel="noopener">@41filmes</a></span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="x" aria-label="Fechar">×</button>
+  <button class="p" aria-label="Anterior">‹</button>
+  <img alt="">
+  <button class="n" aria-label="Próxima">›</button>
+  <div class="c"></div>
+</div>
+
+<script>
+// WhatsApp do Bruno (só números, com DDI 55). Enquanto estiver vazio, o botão vai pro comercial da 41Filmes.
+const WHATS_BRUNO = '5541987983561';
+const MSG = 'Oi, Bruno! Vi a página do Fodaxman e quero conversar sobre o patrocínio pro Norseman.';
+document.getElementById('zap').href = 'https://wa.me/' + (WHATS_BRUNO || '5541997041024') + '?text=' + encodeURIComponent(MSG);
+
+// galeria
+const fotos = [];
+document.querySelectorAll('.grid').forEach(g => {
+  for (let i = +g.dataset.from; i <= +g.dataset.to; i++) {
+    const n = String(i).padStart(2, '0'), idx = fotos.length; fotos.push('img/fotos/' + n + '.jpg');
+    const b = document.createElement('button'); b.setAttribute('aria-label', 'Abrir foto ' + i);
+    b.innerHTML = '<img loading="lazy" src="img/fotos/' + n + '_t.jpg" alt="Bruno Matheus no Fodaxman 2026, foto ' + i + '">';
+    b.onclick = () => abre(idx); g.appendChild(b);
+  }
+});
+const lb = document.getElementById('lb'), lbi = lb.querySelector('img'), lbc = lb.querySelector('.c'); let cur = 0;
+function abre(i){ cur = (i + fotos.length) % fotos.length; lbi.src = fotos[cur]; lbc.textContent = (cur+1) + ' / ' + fotos.length; lb.classList.add('on'); }
+function fecha(){ lb.classList.remove('on'); }
+lb.querySelector('.x').onclick = fecha; lb.querySelector('.p').onclick = () => abre(cur-1); lb.querySelector('.n').onclick = () => abre(cur+1);
+lb.onclick = e => { if (e.target === lb) fecha(); };
+addEventListener('keydown', e => { if (!lb.classList.contains('on')) return; if (e.key==='Escape') fecha(); if (e.key==='ArrowLeft') abre(cur-1); if (e.key==='ArrowRight') abre(cur+1); });
+
+// só um vídeo tocando por vez
+document.querySelectorAll('video').forEach(v => v.addEventListener('play', () => document.querySelectorAll('video').forEach(o => o !== v && o.pause())));
+
+// topo sólido + revelar ao rolar
+const hd = document.getElementById('top');
+addEventListener('scroll', () => hd.classList.toggle('solid', scrollY > 60), {passive:true});
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
