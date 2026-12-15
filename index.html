@@ -95,7 +95,7 @@ section{padding:120px 0}
 .lb .c{position:absolute;bottom:18px;font-size:12px;letter-spacing:.2em;color:var(--mute)}
 
 /* arquivos */
-.files{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.files{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
 .file{border:1px solid var(--line);border-radius:6px;padding:24px;text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:180px;transition:.25s}
 .file:hover{border-color:var(--acc);background:var(--bg2)}
 .file small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
@@ -106,7 +106,7 @@ section{padding:120px 0}
 /* norseman */
 #norseman{position:relative;padding:0;background:#090a0a}
 .nor-hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;padding-bottom:10vh;overflow:hidden}
-.nor-hero .bg{position:absolute;inset:0;background:url(img/fotos/23.jpg) 62% center/cover;filter:grayscale(.35) brightness(.8)}
+.nor-hero .bg{position:absolute;inset:0;background:url(img/fotos/70.jpg) 62% center/cover;filter:grayscale(.35) brightness(.8)}
 .nor-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,10,10,.2),rgba(9,10,10,.55) 55%,#090a0a)}
 .nor-hero .wrap{position:relative;z-index:2}
 .nor-hero h2{font-size:clamp(58px,10vw,150px);margin:16px 0 22px}
@@ -220,12 +220,12 @@ footer a{text-decoration:none;color:#cfc7b8}
   <div class="wrap">
     <div class="head rv" style="margin-bottom:0">
       <div><p class="eyebrow">04 &nbsp;—&nbsp; Fotos</p><h2>Dois dias, <i>em quadros</i></h2></div>
-      <p class="lead">Da represa na véspera até o cume com a equipe. Clique pra ver em tela cheia; as fotos em alta estão na pasta do projeto.</p>
+      <p class="lead">Da represa na véspera até o cume com a equipe. Clique pra ver em tela cheia; as fotos em alta estão pra baixar logo abaixo.</p>
     </div>
     <div class="gal-title"><h3>Véspera</h3><span>11.12 · Nova Veneza</span></div>
-    <div class="grid" data-from="1" data-to="11"></div>
+    <div class="grid" data-from="1" data-to="37"></div>
     <div class="gal-title"><h3>Dia de prova</h3><span>12.12 · da represa ao cume</span></div>
-    <div class="grid" data-from="12" data-to="24"></div>
+    <div class="grid" data-from="38" data-to="73"></div>
   </div>
 </section>
 
@@ -233,13 +233,16 @@ footer a{text-decoration:none;color:#cfc7b8}
   <div class="wrap">
     <div class="head rv">
       <div><p class="eyebrow">05 &nbsp;—&nbsp; Arquivos</p><h2>Tudo pra <i>baixar</i></h2></div>
-      <p class="lead">Versões leves pra mandar no WhatsApp e postar. Os masters em 4K, as fotos em alta e os frames da prova ficam na pasta do projeto.</p>
+      <p class="lead">Versões leves pra mandar no WhatsApp e postar, e as 73 fotos em alta resolução, separadas por dia.</p>
     </div>
     <div class="files rv">
       <a class="file" href="video/filme.mp4" download><small>Filme · 1080p</small><strong>A volta ao Fodaxman</strong><em>Baixar mp4 ↓</em></a>
       <a class="file" href="video/report.mp4" download><small>Report · 1080p</small><strong>Report PT / EN</strong><em>Baixar mp4 ↓</em></a>
       <a class="file" href="video/preparacao.mp4" download><small>Reels · 9:16</small><strong>A preparação</strong><em>Baixar mp4 ↓</em></a>
-      <a class="file" href="https://drive.google.com/drive/folders/1_mysrgczpyPJFZBhNbDtxbra-2AbnVJV" target="_blank" rel="noopener"><small>4K · fotos em alta</small><strong>Pasta do projeto</strong><em>Abrir no Drive ↗</em></a>
+      <a class="file" href="fotos_alta/BrunoMatheus_Fodaxman2026_Vespera_11-12_parte1.zip" download><small>Fotos em alta · 19 fotos</small><strong>Véspera · parte 1</strong><em>Baixar zip · 73 MB ↓</em></a>
+      <a class="file" href="fotos_alta/BrunoMatheus_Fodaxman2026_Vespera_11-12_parte2.zip" download><small>Fotos em alta · 18 fotos</small><strong>Véspera · parte 2</strong><em>Baixar zip · 64 MB ↓</em></a>
+      <a class="file" href="fotos_alta/BrunoMatheus_Fodaxman2026_Prova_12-12_parte1.zip" download><small>Fotos em alta · 18 fotos</small><strong>Prova · parte 1</strong><em>Baixar zip · 74 MB ↓</em></a>
+      <a class="file" href="fotos_alta/BrunoMatheus_Fodaxman2026_Prova_12-12_parte2.zip" download><small>Fotos em alta · 18 fotos</small><strong>Prova · parte 2</strong><em>Baixar zip · 75 MB ↓</em></a>
     </div>
   </div>
 </section>
